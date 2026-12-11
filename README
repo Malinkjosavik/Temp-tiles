@@ -1,0 +1,23 @@
+# Norwegian Coastal Environmental Maps
+
+## Data source and attribution
+
+The environmental map layers in this repository are derived from publicly available datasets provided by the Institute of Marine Research (Havforskningsinstituttet, Norway).
+
+- **Model:** NorKyst800
+- **Reference period:** 2013–2022
+- **Spatial resolution:** 800 × 800 m
+- **Data provider:** Havforskningsinstituttet
+- **Source:** https://kart.hi.no/datasett/#/
+
+## Data processing
+
+The original raster datasets have been visualized in QGIS and converted into XYZ map tiles for use in Microsoft Power BI and Azure Maps.
+
+The colour scales and graphical representations have been adapted for visualization purposes.
+
+## Disclaimer
+
+The maps represent long-term modelled average environmental conditions, not real-time measurements. Local conditions may differ from the modelled values.
+
+All credit for the original environmental datasets belongs to Havforskningsinstituttet.
